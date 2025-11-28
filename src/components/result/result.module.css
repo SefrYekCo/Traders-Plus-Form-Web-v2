@@ -1,0 +1,35 @@
+
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../../images/invest2.jpg") ;
+    background-size: cover;
+}
+
+.container div{
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+h3{
+    color: white;
+}
+
+p{
+    color: white;
+}
+
+h1{
+    color: white;
+}
+
+* {
+    font-family: IRANSansFarsi;
+}
+

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.8207b197.css",
+    "main.js": "/static/js/main.32ce946c.js",
+    "static/media/invest2.jpg": "/static/media/invest2.b0b452211d2f18c7854e.jpg",
+    "static/media/irainsansmobile_medium_f.ttf": "/static/media/irainsansmobile_medium_f.d6fdd4a7a351260c6e08.ttf",
+    "static/media/irainsansmobile_medium_e.ttf": "/static/media/irainsansmobile_medium_e.842b93f7c8721db8e131.ttf",
+    "index.html": "/index.html",
+    "main.8207b197.css.map": "/static/css/main.8207b197.css.map",
+    "main.32ce946c.js.map": "/static/js/main.32ce946c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8207b197.css",
+    "static/js/main.32ce946c.js"
+  ]
+}
